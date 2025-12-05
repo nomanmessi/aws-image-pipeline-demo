@@ -1,0 +1,7 @@
+node_modules/
+uploads/*
+variants/*
+
+# Keep folder structure
+!uploads/.gitkeep
+!variants/.gitkeep

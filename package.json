@@ -1,0 +1,13 @@
+{
+  "name": "aws-image-pipeline-demo",
+  "version": "1.0.0",
+  "description": "Local simulation of an AWS Lambda + S3 image processing pipeline",
+  "main": "simulate_s3_event.js",
+  "type": "module",
+  "scripts": {
+    "process": "node simulate_s3_event.js"
+  },
+  "dependencies": {
+    "sharp": "^0.33.0"
+  }
+}
